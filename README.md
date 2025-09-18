@@ -43,27 +43,22 @@ Instead of manual control, the snake automatically finds the best path to food u
   python snake.py <level> <search_algorithm>
 
 
-Levels:
+## Levels:
 
 level0 → no obstacles
 level1 → 5% obstacles
 level2 → 10% obstacles
 level3 → 15% obstacles
 
-Algorithms:
+## Algorithms:
 bfs, dfs, ucs, ids, a*, random, greedy_bfs
 
-✅ Example:
+Example:
 python snake.py level2 astar
 
-🎮 Gameplay
+## 🎮 Gameplay
 Snake automatically finds the path to food.
 Obstacles appear depending on level difficulty.
 Game ends if the snake hits a wall, obstacle, or timer runs out.
 Score increases when food is collected.
 
-📊 Applications
-
-Understanding AI search algorithms in a fun, interactive way
-Comparing algorithm efficiency and behavior in dynamic environments
-Educational tool for AI + Game Development
