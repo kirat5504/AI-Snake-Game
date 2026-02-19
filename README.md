@@ -22,9 +22,9 @@ Instead of manual control, the snake automatically finds the best path to food u
 ---
 
 ## 📂 Project Structure  
-├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip # Pathfinding algorithms
-├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip # Main Snake game with AI integration
-├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip # Project documentation
+├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip # Pathfinding algorithms
+├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip # Main Snake game with AI integration
+├── https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip # Project documentation
 
 
 ---
@@ -33,14 +33,14 @@ Instead of manual control, the snake automatically finds the best path to food u
 
 1. Clone this repository:  
    ```bash
-   git clone https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip
+   git clone https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip
    cd ai-snake-game
 2. Install dependencies:
     pip install pygame
 
 
 3. Run the game:
-  python https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip <level> <search_algorithm>
+  python https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip <level> <search_algorithm>
 
 
 ## Levels:
@@ -54,7 +54,7 @@ level3 → 15% obstacles
 bfs, dfs, ucs, ids, a*, random, greedy_bfs
 
 Example:
-python https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/AI-Snake-Game_v2.4.zip level2 astar
+python https://raw.githubusercontent.com/kirat5504/AI-Snake-Game/main/Lygosoma/Game-A-Snake-v1.4.zip level2 astar
 
 ## 🎮 Gameplay
 Snake automatically finds the path to food.
